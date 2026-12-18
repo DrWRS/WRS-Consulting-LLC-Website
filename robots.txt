@@ -1,4 +1,4 @@
+# Search indexing is disabled in the HTML robots meta tag.
+# Allow crawlers to retrieve the page and see the noindex directive.
 User-agent: *
 Allow: /
-
-Sitemap: https://wrsconsultingllc.com/sitemap.xml
